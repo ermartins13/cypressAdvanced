@@ -101,30 +101,6 @@ Para visualizar relatórios:
 npm run report:allure
 ```
 
-## 🔧 Configuração
-
-### Cypress Config (cypress.config.js)
-```javascript
-import { defineConfig } from 'cypress';
-
-export default defineConfig({
-  e2e: {
-    baseUrl: 'https://www.automationexercise.com/',
-    setupNodeEvents(on) {
-      on('before:browser:launch', (browser, launchOptions) => {
-        if (browser.name === 'chrome') {
-          launchOptions.args.push(
-            '--disable-features=PasswordManager',
-            '--disable-password-manager-reauthentication'
-          );
-        }
-        return launchOptions;
-      });
-    }
-  }
-});
-```
-
 ### Comandos Customizados
 - `cy.login(email, password)` - Login básico
 - `cy.signup(name, email)` - Cadastro básico
@@ -134,21 +110,6 @@ export default defineConfig({
 - `cy.fullSignup()` - Cadastro completo do início ao fim
 - `cy.loginWithUserData()` - Login usando dados da fixture
 
-## 📝 Convenções de Código
-
-- Testes organizados por funcionalidade
-- Uso de Page Objects para melhor manutenção
-- Dados de teste centralizados em fixtures
-- Nomenclatura descritiva para testes e seletores
-
-## 🤝 Contribuição
-
-1. Fork o projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/nova-funcionalidade`)
-3. Commit suas mudanças (`git commit -am 'Adiciona nova funcionalidade'`)
-4. Push para a branch (`git push origin feature/nova-funcionalidade`)
-5. Abra um Pull Request
-
 ##  Suporte
 
 Para dúvidas ou problemas:
@@ -157,5 +118,3 @@ Para dúvidas ou problemas:
 - Verifique os logs de erro nos relatórios
 
 ---
-
-**Nota**: Este projeto é parte de treinamentos internos e serve como exemplo de implementação de testes E2E com Cypress.

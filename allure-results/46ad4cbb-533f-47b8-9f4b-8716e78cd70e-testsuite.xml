@@ -1,0 +1,15 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1758411775452' stop='1758411796487'>
+    <name>Cenário 3: Compra de Produto</name>
+    <title>Cenário 3: Compra de Produto</title>
+    <test-cases>
+        <test-case start='1758411775452' status='passed' stop='1758411796486'>
+            <name>Deve comprar produto com sucesso usando dados compartilhados</name>
+            <title>Deve comprar produto com sucesso usando dados compartilhados</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

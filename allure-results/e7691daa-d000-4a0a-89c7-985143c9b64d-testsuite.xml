@@ -1,0 +1,23 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1758411757525' stop='1758411771065'>
+    <name>Cenário 2: Cadastro de Usuário</name>
+    <title>Cenário 2: Cadastro de Usuário</title>
+    <test-cases>
+        <test-case start='1758411757526' status='passed' stop='1758411769195'>
+            <name>Deve realizar cadastro com sucesso</name>
+            <title>Deve realizar cadastro com sucesso</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1758411769236' status='passed' stop='1758411771064'>
+            <name>Deve mostrar erro para email inválido</name>
+            <title>Deve mostrar erro para email inválido</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>
